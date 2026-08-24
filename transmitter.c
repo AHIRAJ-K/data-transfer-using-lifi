@@ -11,9 +11,8 @@ if(Serial.available())
 {
 char c = Serial.read();
 sendByte(c);
-// STRONG GAP BETWEEN CHARACTERS
 digitalWrite(laserPin, LOW);
-delay(50); // increase if needed (20–50 ms)
+delay(50);
 }
 }
 void sendByte(byte data)
